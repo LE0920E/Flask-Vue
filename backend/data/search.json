@@ -1,0 +1,35 @@
+{
+    "vue":[
+        {
+            "title":"Vue.js - 渐进式 JavaScript 框架 | Vue.js",
+            "url":"https://cn.vuejs.org/",
+            "desc":"基于标准 HTML、CSS 和 JavaScript 构建，提供容易上手的 API 和一流的文档。",
+            "data":""
+        }
+    ],
+    "bilibili":[
+        {
+            "title":"哔哩哔哩 (゜-゜)つロ 干杯~-bilibili",
+            "url":"https://www.bilibili.com/",
+            "desc":"bilibili是国内知名的视频弹幕网站，这里有最及时的动漫新番，最棒的ACG氛围，最有创意的Up主。大家可以在这里找到许多欢乐。",
+            "data":""
+        }
+    ],
+    "bing":[
+        {
+            "title":"微软 Bing 搜索 - 国内版",
+            "url":"https://www.bing.com/",
+            "desc":"微软Bing搜索是国际领先的搜索引擎，为中国用户提供网页、图片、视频、词典、翻译、地图等全球信息搜索服务。",
+            "data":""
+        }
+    ],
+    "通义千问":[
+        {
+            "title":"通义-网页版登录入口 - 阿里巴巴自研深度思考",
+            "url":"https://www.tongyi.com",
+            "desc":"通义-阿里巴巴大模型,解答问题,文档阅读,AI写作,AI PPT,实时记录,阅读助手,帮你生活办公效率翻倍. 即刻点击进入,立即登录体验高效、便捷的AI服务!",
+            "data":""
+        }
+    ]
+
+}
